@@ -1,0 +1,6 @@
+{
+  "name": "PDF Form Filler & Smart Editor",
+  "description": "Editor y llenador interactivo de PDFs 100% Client-Side. Soporta AcroForms interactivos y edición directa mediante parches de color inteligente (Smart Overlay) sobre documentos planos y escaneados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
